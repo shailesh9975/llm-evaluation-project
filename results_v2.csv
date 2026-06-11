@@ -1,0 +1,4 @@
+Prompt,Model A BERTScore,Model B BERTScore,Model A Hallucination Risk,Model B Hallucination Risk,Winner
+What is machine learning?,0.97,0.923,Low,High,Model A
+Explain REST API in simple terms.,0.95,0.893,Low,Medium,Model A
+What is a neural network?,0.946,0.895,Low,Medium,Model A

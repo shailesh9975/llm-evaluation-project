@@ -1,0 +1,4 @@
+Prompt,Model A Response,Model B Response,Model A Score,Model B Score,Winner
+What is machine learning?,Machine learning is a subset of AI where computers learn from data to make decisions.,Machine learning means machines can learn.,0.5,0.23,Model A
+Explain REST API in simple terms.,A REST API is a way for applications to communicate over the internet using HTTP requests.,REST API is a kind of API. It is used in web development.,0.52,0.27,Model A
+What is a neural network?,A neural network is a system of algorithms modeled after the human brain to recognize patterns.,Neural networks are used in deep learning and AI stuff.,0.64,0.09,Model A

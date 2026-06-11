@@ -1,0 +1,36 @@
+
+====================================================
+         LLM EVALUATION REPORT — DAY 3
+====================================================
+
+OVERVIEW
+--------
+Total prompts evaluated : 3
+Model A wins            : 3
+Model B wins            : 0
+Overall winner          : Model A
+
+METRIC AVERAGES
+---------------
+                  Model A    Model B
+BERTScore       :  0.955      0.904
+Hallucination   :  0.000      0.150  (lower is better)
+Final Score     :  0.738      0.637
+
+FINDINGS
+--------
+- Model A achieves a higher semantic similarity to reference answers
+  (BERTScore 0.955 vs 0.904), indicating stronger accuracy.
+
+- Model B shows higher hallucination risk (avg penalty 0.150),
+  suggesting responses drift from factual grounding more often.
+
+- Based on weighted scoring across all metrics, Model A is
+  the recommended model for production use in this evaluation set.
+
+RECOMMENDATION
+--------------
+Deploy Model A for user-facing tasks.
+Flag Model B responses for human review before deployment.
+
+====================================================

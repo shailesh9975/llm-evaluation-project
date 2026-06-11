@@ -1,0 +1,4 @@
+Question,Similarity,Context Precision,Context Recall,Hallucination Risk
+What is AWS?,0.713,0.833,0.5,Low
+What is a REST API?,0.587,0.444,0.444,Medium
+What is Machine Learning?,0.846,0.909,0.833,Low

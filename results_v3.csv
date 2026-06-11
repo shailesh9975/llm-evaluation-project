@@ -1,0 +1,4 @@
+Prompt,A – BERTScore,A – Length,A – Tone,A – Hallucination,A – Final Score,B – BERTScore,B – Length,B – Tone,B – Hallucination,B – Final Score,Winner
+What is machine learning?,0.97,0.6,0.7,0.0,0.745,0.923,0.2,0.7,0.25,0.617,Model A
+Explain REST API in simple terms.,0.95,0.6,0.7,0.0,0.735,0.893,0.6,0.55,0.1,0.666,Model A
+What is a neural network?,0.946,0.6,0.7,0.0,0.733,0.895,0.6,0.35,0.1,0.627,Model A
